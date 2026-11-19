@@ -6,24 +6,24 @@ ROLL NUMBER: 24f2006026
 Student Email Id: 24f2006026@ds.study.iitm.ac.in
 
 Folder Structure(Recommended):
-project-name/
+project-name/ <br>
 │
-├── notebooks/
-│   ├── milestone-1.ipynb
-│   ├── milestone-2.ipynb
-│   └── final_notebook.ipynb
-│
-├── src/
-│   ├── train.py
-│   ├── inference.py
-│   └── utils.py
-│
-├── reports/
-│   ├── milestone-1-report.pdf
-│   ├── milestone-2-report.pdf
-│   └── final-report.pdf
-│
-├── models/
-│
-├── requirements.txt
-└── README.md
+├── notebooks/<br>
+│   ├── milestone-1.ipynb<br>
+│   ├── milestone-2.ipynb<br>
+│   └── final_notebook.ipynb<br>
+│<br>
+├── src/<br>
+│   ├── train.py<br>
+│   ├── inference.py<br>
+│   └── utils.py<br>
+│<br>
+├── reports/<br>
+│   ├── milestone-1-report.pdf<br>
+│   ├── milestone-2-report.pdf<br>
+│   └── final-report.pdf<br>
+│<br>
+├── models/<br>
+│<br>
+├── requirements.txt<br>
+└── README.md<br>
